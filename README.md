@@ -20,4 +20,4 @@ Lil' Red Book is a beautiful, offline reading app for "Quotations from Chairman 
 
 ## Privacy
 
-Lil' Red Book collects **no data**. Your reading progress, bookmarks, and preferences are stored only on your device. See our [Privacy Policy](https://michael-wojcik.github.io/LilRedBook/privacy.html).
+Lil' Red Book collects **no data**. Your reading progress, bookmarks, and preferences are stored only on your device. See our [Privacy Policy](https://michael-wojcik.github.io/lil-red-book-support/privacy.html).
