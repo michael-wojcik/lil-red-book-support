@@ -1,6 +1,6 @@
 # Lil' Red Book - Support
 
-This repository is for **support requests and feedback** for the [Lil' Red Book](https://apps.apple.com/app/lil-red-book) iOS app.
+This repository is for **support requests and feedback** for the Lil' Red Book iOS app.
 
 ## About the App
 
